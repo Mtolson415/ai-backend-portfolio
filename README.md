@@ -62,3 +62,7 @@ Source notes are baked-in synthetic fixtures. Recover them from Git; persist out
 This reference is a small, synchronous service for local demonstration, not a production multi-tenant service or arbitrary-code sandbox. It has no browser, shell-execution endpoint, Proxmox credentials or Docker administration endpoint. No real Supabase migration or home-lab deployment is claimed.
 
 Original reference code is MIT licensed. Third-party projects in the catalog retain their own licenses; model weights and complete upstream source snapshots are not redistributed.
+
+## Publication maintenance — 2026-11-15
+
+Public documentation was generalized to separate reusable project information from owner-specific operational context. Private handoffs retain necessary continuity. Review future public changes for personal identifiers, device inventory and private repository names. Earlier Git revisions are unchanged.
