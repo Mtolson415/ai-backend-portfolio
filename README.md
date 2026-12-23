@@ -66,3 +66,7 @@ Original reference code is MIT licensed. Third-party projects in the catalog ret
 ## Publication maintenance — 2026-11-15
 
 Public documentation was generalized to separate reusable project information from owner-specific operational context. Private handoffs retain necessary continuity. Review future public changes for personal identifiers, device inventory and private repository names. Earlier Git revisions are unchanged.
+
+---
+
+[Michael Tolson](https://github.com/Mtolson415) · [Portfolio](https://miketolson.com/)
