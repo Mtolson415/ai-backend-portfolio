@@ -1,4 +1,8 @@
+![Michael Tolson · AI Backend Engineering](docs/mt-banner.svg)
+
 # AI Backend Engineering
+
+[Architecture work and acceptance criteria](docs/HEPHAESTUS.md) · [Run the demo](#run-the-synthetic-demo) · [Verification](docs/VERIFICATION.md)
 
 [![Verify synthetic reference tools](https://github.com/Mtolson415/ai-backend-portfolio/actions/workflows/verify.yml/badge.svg)](https://github.com/Mtolson415/ai-backend-portfolio/actions/workflows/verify.yml)
 
